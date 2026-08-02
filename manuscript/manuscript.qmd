@@ -2,10 +2,10 @@
 title: "Replication of Stellar et al. (2018): Awe and Humility"
 shorttitle: "Awe Replication"
 author:
-  - name: Felix Schönbrodt
+  - name: Alex Kinn
     corresponding: true
     orcid: 0000-0002-8282-3910
-    email: felix.schoenbrodt@psy.lmu.de
+    email: Alex.Kinn@campus.lmu.de
     affiliations:
       - name: Generic University
         department: Department of Scholarly Studies
@@ -58,7 +58,19 @@ This is my first paragraph. Any section headings in the introduction should be i
 
 ## Section in Introduction
 
-This is a reference [@cohen2003applied].
+This study is a direct replication and extension attempt of the results of Study 3 from Stellar et al. 2018 (Awe and Humility; http://dx.doi.org/10.1037/pspi0000109) using identical (insofar possible) methodology and analysis. This replication attempt is a Collaborative Replication & Education Project (CREP OSF: https://osf.io/flaue/wiki?wiki=6auhv)
+
+The authors proposed, guided by an appraisal-tendency framework of emotion, “that when individuals encounter an entity that is vast and challenges their worldview, they feel awe, which leads to self-diminishment and subsequently humility” (p. 258). 
+Specifically, they hypothesize that “Momentary experiences of awe increase humility more than neutral or positive comparison states” (p. 260). 
+
+In their Study 3, this is operationalized by a video intervention that is supposed to induce awe (compared to a neutral control condition), which in turn should lead to more humility in a behavioral measure (Preregistration: H1).
+
+While we closely followed the original protocol, several planned modifications were necessary (e.g., translation into German, an adapted sample size). A complete list of deviations can be found at [https://osf.io/cy287](https://osf.io/cy287)
+
+Extensions in this replication include a new video condition, which serves as a new (more modern) awe inducing video version of the original awe inducing video manipulation (Pregesstration: H2), and six exploratory research questions, whereas only E1 ("The new (more modern) awe inducing video leads to higher awe ratings compared to the old awe inducing video.") is researched.
+
+
+
 
 # Method
 
@@ -68,9 +80,12 @@ The hypotheses, operationalizations, analysis plan, inference criteria, and samp
 
 The initial sample had `r nrow(dat0)` participants. We preregistered to exclude participants who did not write anything in the writing assignment (`r sum(!dat0$has_writing_assignment)` exclusions) or indicated that their data should not be used (`r sum(!dat0$has_agreed)` exclusions), leading to a final sample size of *n* = `r nrow(dat)`. The final sample had a mean age of `r mean(demo$age, na.rm = TRUE) %>% round(1)` (*SD* = `r sd(demo$age, na.rm = TRUE) %>% round(1)`, range: `r min(demo$age, na.rm = TRUE)`--`r max(demo$age, na.rm = TRUE)`).
 
-## Measures
+## Materials 
+The Stimulus material has the levels Neutral, where eg. the audio track was translated, Awe Original, which is a zoom to the scale of the galaxy and Awe Modern, which is similar in content. Detailed aspects available in M13 in the preregestration. 
+
 
 ## Procedure
+After consenting to Pre-Experimental-terms of the online survey, participents were randomly assigned to watch one stimulus level. After fully watching the stimulus, participants had 2 minutes to write about own strenghts and weeknesses respectively, (imagining they tell them to a just met stranger). Then participants had to rate their emotional state in the categories "Ehrfurcht"(awe), "Angst"(fear), "Staunen"amazement, "Freude"(happinges), "Faszination" (fascination), followed by Post-Expermental Inquiries (eg.content of Stimuli/expected research question)
 
 ## Statistical Procedure
 
