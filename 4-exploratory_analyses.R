@@ -38,9 +38,10 @@ t.test(
 #---------------------------------------------------------------
 
 # E1: The new (more modern) awe inducing video leads to higher awe ratings compared to the old awe inducing video.
-
-
-# E2: The new (more modern) awe inducing video leads to more behavioral humility compared to the old awe inducing video.
+t1_E1t.test(dat$awe[dat$condition == "exp_new"], dat$awe[dat$condition == "exp_old"],alternative = "greater", mu = 0, paired = FALSE, conf.level = 0.95)
+#care that althought this is a h1 with higher intervall, the t-test has a two sided alternative
+d_E1 = cohens_d(dat$awe[dat$condition == "exp_new"], dat$awe[dat$condition == "exp_old"], data = dat, ci = 0.95)
+# E2: The awe inducing video leads to more behavioral humility compared to the old awe inducing video.
 
 
 # E3: The screen size moderates the awe inducing effect of the video (awe video vs. control condition), with larger screens leading to larger effects.
@@ -49,7 +50,7 @@ t.test(
 # E4: We will explore alternative ways of operationalizing the behavioral measure which do not discard participants with zero reported weaknesses.
 
 
-# E5: We will exclude participants based on some post-randomization control questions (being aware of consequences for causal inference due to the breaking of randomization) 
+# E5: We will exclude participants based on some post-randomization control questions (being aware of consequences for causal inference due to the breaking of randomization)
 
 
 # E6: We explore the moderating effect of participants’ self-reported attentiveness on the awe-inducing effect of the video (awe video vs. control condition).
