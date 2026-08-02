@@ -87,11 +87,28 @@ The Stimulus material has the levels Neutral, where eg. the audio track was tran
 ## Procedure
 After consenting to Pre-Experimental-terms of the online survey, participents were randomly assigned to watch one stimulus level. After fully watching the stimulus, participants had 2 minutes to write about own strenghts and weeknesses respectively, (imagining they tell them to a just met stranger). Then participants had to rate their emotional state in the categories "Ehrfurcht"(awe), "Angst"(fear), "Staunen"amazement, "Freude"(happinges), "Faszination" (fascination), followed by Post-Expermental Inquiries (eg.content of Stimuli/expected research question)
 
-## Statistical Procedure
+## Statistical Analysis
+For the confirmatory analysis, participants who listed a number of strenghts or weaknesses that are more than 3 SDs from the mean, all participants listing 0 weaknesses are excluded. Participents declining the statement "I have completed the study conscientiously. I consent to my data being used for the analysis." are excludede. Also non-normality of the balance score is assumed. Therefore 
+a log transformation is applied. 
+
+We will use listwise deletion based on all variables that are necessary for each statistical analysis.  (log2(numberof strengths / number of weaknesses)))
+
+The awe emotional state is computed as the mean of three items (Item1: Staunen, Item 2: Faszination, Item 3: Ehrfurcht.)
+
+Statistical models for the hypothesis are
+
+H1: two-group t-test comparing the log-transformed balance score of the Neutral video vs. the Awe Original video.
+
+H2: two-group t-test comparing the log-transformed balance score of the Neutral video vs. the Awe Modern video.
+
+E1: two- group t-test compaing the awe score of the Awe Modern video vs. the Awe Original Video.
+
+all test are tested at a significance level of alpha = 0.05, all hypothesis are tested one-sided
+
 
 ## Deviations from Preregistration
 
-Nur wenn es welche gab.
+Different from the pregestration, the exlporatory hypothesis was tested on the upper and instead of two sided, to infer correct statistical implications. 
 
 # Results
 
