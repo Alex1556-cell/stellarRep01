@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -178,27 +213,30 @@ window.Quarto = {
 <p>This study is a direct replication and extension attempt of the results of Study 3 from Stellar et al.&nbsp;2018 (Awe and Humility; http://dx.doi.org/10.1037/pspi0000109) using identical (insofar possible) methodology and analysis. This replication attempt is a Collaborative Replication &amp; Education Project (CREP OSF: https://osf.io/flaue/wiki?wiki=6auhv)</p>
 <p>The authors proposed, guided by an appraisal-tendency framework of emotion, “that when individuals encounter an entity that is vast and challenges their worldview, they feel awe, which leads to self-diminishment and subsequently humility” (p.&nbsp;258). Specifically, they hypothesize that “Momentary experiences of awe increase humility more than neutral or positive comparison states” (p.&nbsp;260).</p>
 <p>In their Study 3, this is operationalized by a video intervention that is supposed to induce awe (compared to a neutral control condition), which in turn should lead to more humility in a behavioral measure (Preregistration: H1).</p>
-<p>While we closely followed the original protocol, several planned modifications were necessary (e.g., translation into German, an adapted sample size). A complete list of deviations can be found at <a href="https://osf.io/cy287">https://osf.io/cy287</a></p>
+<p>While we closely followed the original protocol, several planned modifications were necessary (e.g., translation into German, an adapted sample size). A complete list of deviations can be found at <a href="https://osf.io/cy287" class="uri">https://osf.io/cy287</a></p>
 <p>Extensions in this replication include a new video condition, which serves as a new (more modern) awe inducing video version of the original awe inducing video manipulation (Pregesstration: H2), and six exploratory research questions, whereas only E1 (“The new (more modern) awe inducing video leads to higher awe ratings compared to the old awe inducing video.”) is researched.</p>
 </section>
 </section>
 <section id="method" class="level1">
 <h1>Method</h1>
-<p>The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <a href="https://osf.io/537aq" class="uri">https://osf.io/537aq</a>. Open material and data are available at <a href="https://osf.io/cy287">https://osf.io/cy287</a>.</p>
+<p>The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <a href="https://osf.io/537aq" class="uri">https://osf.io/537aq</a>. Open material and data are available at <a href="https://osf.io/cy287" class="uri">https://osf.io/cy287</a>.</p>
 <section id="participants" class="level2">
 <h2 data-anchor-id="participants">Participants</h2>
 <p>The initial sample had 189 participants. We preregistered to exclude participants who did not write anything in the writing assignment (26 exclusions) or indicated that their data should not be used (1 exclusions), leading to a final sample size of <em>n</em> = 162. The final sample had a mean age of 32 (<em>SD</em> = 16.2, range: 18–77).</p>
 </section>
 <section id="materials" class="level2">
 <h2 data-anchor-id="materials">Materials</h2>
-<p>The Stimulus material has the levels Neutral, where eg. the audio track was translated, Awe Original, which is a zoom to the scale of the galaxy and Awe Modern, which is similar in content. Detailed aspects available in M13 in the preregestration.</p>
+<p>The stimulus material consisted of a single factor (video condition) with three levels: Neutral, Awe Original, and Awe Modern. In the Neutral condition, an instructional video on wall construction was used; the original audio track was translated into German and re-dubbed with comparable neutral background music. The Awe Original condition depicted a zoom out from Earth to the scale of the galaxy. The Awe Modern condition featured content-wise similar, modernized space zoom footage accompanied by the overdubbed original music track. Further details regarding the stimulus materials are specified in Section M13 of the preregistration.</p>
 </section>
 <section id="procedure" class="level2">
 <h2 data-anchor-id="procedure">Procedure</h2>
-<p>After consenting to Pre-Experimental-terms of the online survey, participents were randomly assigned to watch one stimulus level. After fully watching the stimulus, participants had 2 minutes to write about own strenghts and weeknesses respectively, (imagining they tell them to a just met stranger). Then participants had to rate their emotional state in the categories “Ehrfurcht”(awe), “Angst”(fear), “Staunen”amazement, “Freude”(happinges), “Faszination” (fascination), followed by Post-Expermental Inquiries (eg.content of Stimuli/expected research question)</p>
+<p>After consenting to the pre-experimental terms of the online survey, participants were randomly assigned to watch one of the three stimulus videos. Immediately after watching the complete video, participants completed a 2-minute writing task in which they were instructed to describe their personal strengths and weaknesses respectively, imagining they were speaking to a person they had just met. Subsequently, participants rated their current emotional state on items including awe (Ehrfurcht), fear (Angst), wonder (Staunen), happiness (Freude), and fascination (Faszination). Finally, participants completed post-experimental inquiries regarding stimulus content, perceived study intent, and technical compliance.</p>
 </section>
 <section id="statistical-analysis" class="level2">
 <h2 data-anchor-id="statistical-analysis">Statistical Analysis</h2>
+<p>For the confirmatory analyses, participants are excluded if the total number of listed strengths or weaknesses deviates by more than 3 SDs from the sample mean, or if they listed zero weaknesses. Furthermore, participants are excluded if they decline the conscientious completion statement (“I have completed the study conscientiously. I consent to my data being used for the analysis.”). To account for the expected non-normality of the balance score, a log transformation is applied to the ratio of strengths to weaknesses:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>$$\text{Balance Score} = \log_2\left(\frac{\text{number of strengths}}{\text{number of weaknesses}}\right)$$</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>We apply listwise deletion based on all variables required for each specific statistical analysis. The composite awe score is calculated as the mean across three emotion items: Staunen (wonder), Faszination (fascination), and Ehrfurcht (awe). All directional hypotheses are tested using one-sided two-sample t-tests at an alpha level of <span class="math inline">\alpha = .05</span>: H1: Two-sample t-test comparing the log-transformed balance score between the Neutral and Awe Original conditions. H2: Two-sample t-test comparing the log-transformed balance score between the Neutral and Awe Modern conditions. E1: Two-sample t-test comparing the composite awe score between the Awe Modern and Awe Original conditions.</p>
 </section>
 <section id="deviations-from-preregistration" class="level2">
 <h2 data-anchor-id="deviations-from-preregistration">Deviations from Preregistration</h2>
