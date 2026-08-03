@@ -29,7 +29,7 @@ author-note:
 abstract: "This document is a template."
 impact-statement: "This template helps you get started."
 keywords: [Keyword 1, Keyword 2, Keyword 3]
-bibliography: bibliography.bib
+bibliography: references.bib
 mask: false
 format:
   apaquarto-pdf:
@@ -53,17 +53,13 @@ library(papaja)  # for formatting of APA style t-tests etc.
 
 <!-- The introduction should not have a level-1 heading such as Introduction. -->
 
-This is my first paragraph. Any section headings in the introduction should be in levels 2--5.
+Grounded in an appraisal-tendency framework of emotion, experiences of awe—elicited by vast and worldview-challenging entities—have been proposed to induce self-diminishment and subsequently foster state humility (Stellar et al., 2018). The present study is a direct replication and extension attempt of Study 3 from Stellar et al. (2018). Stellar et al. (2018) hypothesized that "momentary experiences of awe increase humility more than neutral or positive comparison states" (p. 260) and operationalized this in Study 3 via a video intervention intended to induce awe relative to a neutral control condition, measuring state humility through a behavioral writing task. This replication attempt is conducted as part of the Collaborative Replication & Education Project (CREP; https://osf.io/flaue/).
 
-## Section in Introduction
+We follow a direct replication and extension approach. First, we test whether the original awe-inducing video increases behavioral humility relative to a neutral control condition (H1). Second, as an extension, we introduce a modernized awe-inducing video condition to examine whether it similarly increases behavioral humility compared to the neutral control condition (H2).
 
-This study is a direct replication and extension attempt of the results of Study 3 from Stellar et al. 2018 (Awe and Humility; <http://dx.doi.org/10.1037/pspi0000109)> using identical (insofar possible) methodology and analysis. The authors proposed, guided by an appraisal-tendency framework of emotion, “that when individuals encounter an entity that is vast and challenges their worldview, they feel awe, which leads to self-diminishment and subsequently humility” (p. 258). Specifically, they hypothesize that “Momentary experiences of awe increase humility more than neutral or positive comparison states” (p. 260). In Study 3, this was operationalized by a video intervention intended to induce awe (compared to a neutral control condition), which in turn should lead to more humility in a behavioral writing measure. This replication attempt is conducted as part of the Collaborative Replication & Education Project (CREP; [https://osf.io/flaue/)\[cite:](https://osf.io/flaue/)\[cite:) 3, 5\].
+While we closely followed the original protocol, several planned modifications were necessary, including translation into German, re-dubbing of the control video audio, and an adapted sample size to accommodate three experimental conditions. A complete list of all known deviations from the original study is available online (https://osf.io/cy287).
 
-We follow a direct replication and extension approach. First, we test whether the original awe-inducing video increases behavioral humility relative to a neutral control condition (H1). Second, as an extension, we introduced a modernized awe-inducing video version to examine whether it similarly increases behavioral humility compared to the neutral control condition (H2).
-
-While we closely followed the original protocol, several planned modifications were necessary, including translation into German and an adapted sample size to accommodate three experimental conditions. A complete list of all known deviations from the original study is available online ([https://osf.io/cy287)](https://osf.io/cy287)\[cite:).
-
-Finally, although six exploratory research questions were listed in our preregistration, we report only exploratory question that were actually analyzed: whether the new (more modern) awe-inducing video leads to higher awe ratings compared to the old awe-inducing video (E1). Also, we will explore alternative ways of operationalizing the behavioral measure which do not discard participants with zero reported weaknesses (E4). For transparency, we note that while multiple exploratory analyses were preregistered, the decision to present only E1 and E4 was made independently of analysis outcomes and does not reflect cherry-picking based on favorable results.
+Finally, although six exploratory research questions were listed in our preregistration (https://osf.io/537aq), we report only the exploratory questions that were actually analyzed: whether the new (more modern) awe-inducing video leads to higher awe ratings compared to the original awe video (E1), and alternative ways of operationalizing the behavioral measure that do not discard participants with zero reported weaknesses (E4). For transparency, we note that while multiple exploratory analyses were preregistered, the decision to present only E1 and E4 was made independently of analysis outcomes and does not reflect cherry-picking based on favorable results.
 
 # Method
 
@@ -95,7 +91,15 @@ E4: Two-sample t-test comparing the log-transformed balance score between the Ne
 
 ## Deviations from Preregistration
 
-Different from the pregestration, the exlporatory hypothesis was tested on the upper and instead of two sided, to infer correct statistical implications.
+## Deviations from Preregistration
+
+While our confirmatory hypotheses, design, and main analytical pipelines strictly adhered to the preregistered protocol (https://osf.io/537aq), a few deviations between the preregistered plan and the final manuscript occurred:
+
+1. **Directionality of Exploratory Test (E1):** In the preregistration (Section AP7), all exploratory hypotheses were specified to be tested two-sided at $\alpha = .05$. However, Exploratory Question E1—evaluating whether the modernized awe video elicited higher subjective awe ratings than the original awe video—was tested as a directional (one-sided) Welch two-sample $t$-test to specifically evaluate whether visual modernization maintained or enhanced elicited awe.
+2. **Reporting of Exploratory Research Questions:** Although six exploratory research questions (E1–E6) were preregistered, only E1 (comparison of elicited awe between video conditions) and E4 (robustness check with an alternative ratio operationalization retaining zero-weakness participants) are presented in this manuscript. This selection was made to maintain conciseness and focus, and was implemented independently of analysis outcomes.
+3. **Achieved Sample Size for Primary Confirmatory Tests:** The preregistration planned for a total target sample size of $N = 150$ ($n = 50$ per condition) to achieve 80% statistical power assuming $d = 0.51$. Although initial data collection reached $N = 189$ participants, listwise deletion mandated by our preregistered exclusion rules (specifically excluding participants reporting zero weaknesses) reduced the final sample size available for confirmatory tests below the planned 50 participants per condition ($n_{\text{control}} = 35$, $n_{\text{Awe Original}} = 38$, $n_{\text{Awe Modern}} = 41$).
+
+# Results
 
 ## Scale Reliability and Manipulation Checks
 
