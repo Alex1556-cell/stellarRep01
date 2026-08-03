@@ -39,8 +39,10 @@ t.test(
 
 # E1: The new (more modern) awe inducing video leads to higher awe ratings compared to the old awe inducing video.
 t1_E1 = t.test(dat$awe[dat$condition == "exp_new"], dat$awe[dat$condition == "exp_old"],alternative = "greater", mu = 0, paired = FALSE, conf.level = 0.95)
+t1_E1
 #care that althought this is a h1 with higher intervall, the t-test has a two sided alternative
 d_E1 = cohens_d(dat$awe[dat$condition == "exp_new"], dat$awe[dat$condition == "exp_old"], data = dat, ci = 0.95)
+d_E1
 # E2: The awe inducing video leads to more behavioral humility compared to the old awe inducing video.
 
 
