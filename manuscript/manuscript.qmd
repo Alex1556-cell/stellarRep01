@@ -15,10 +15,11 @@ author-note: |
   Abgabedatum: [Abgabedatum eintragen]
   Korrespondenzadresse: Alex Kinn, Department Psychologie, Ludwig-Maximilians-Universität München, Leopoldstr. 13, 80802 München. E-Mail: Alex.Kinn@campus.lmu.de
 abstract: |
-  As part of the Collaborative Replication & Education Project (CREP), this study conducted a direct replication and extension of Study 3 by Stellar et al. (2018) to examine whether momentary experiences of awe increase state behavioral humility. German-speaking adult participants ($N = 162$) were randomly assigned to watch a neutral control video, the original awe-inducing space-zoom video, or a modernized awe video. Behavioral humility was operationalized as the log-transformed ratio of personal strengths to weaknesses reported during a writing task. Manipulation checks confirmed that both the original awe video ($M = 5.07, SD = 1.33$) and the modern awe video ($M = 4.90, SD = 1.47$) elicited significantly higher subjective awe than the neutral control video ($M = 2.19, SD = 1.15$; $p < .001$, Cohen's $d = 2.32, 95\%\text{ CI } [1.83, 2.81]$ and $d = 2.06, 95\%\text{ CI } [1.58, 2.53]$, respectively). However, contrary to original findings, behavioral humility did not significantly increase in the original awe condition ($M = 0.55, p = .212$) or the modern awe condition ($M = 0.67, p = .602$) relative to control ($M = 0.64$). These findings suggest that while brief video interventions reliably evoke subjective awe, they do not consistently shift behavioral self-presentation outcomes in online settings.
+  As part of the Collaborative Replication & Education Project (CREP), this study conducted a direct replication and extension of Study 3 by Stellar et al. (2018) to examine whether momentary experiences of awe increase state behavioral humility. German-speaking adult participants ($N = 162$) were randomly assigned to watch a neutral control video, the original awe-inducing space-zoom video, or a modernized awe video. Behavioral humility was operationalized as the log-transformed ratio of personal strengths to weaknesses reported during a writing task. Manipulation checks confirmed that both the original awe video ($M = 5.07, SD = 1.33$) and the modern awe video ($M = 4.90, SD = 1.47$) elicited significantly higher subjective awe than the neutral control video ($M = 2.19, SD = 1.15$; $p < .001$, Cohen's $d = 2.32, 95\%\text{ CI } [1.83, 2.81]$ and $d = 2.06, 95\%\text{ CI } [1.58, 2.53]$, respectively). However, contrary to original findings, behavioral humility did not significantly increase in the original awe condition ($M = 0.55, SD = 0.5, p = .212$) or the modern awe condition ($M = 0.67, SD = 0.50, p = .602$) relative to control ($M = 0.64, SD = 0.47$). These findings suggest that while brief video interventions reliably evoke subjective awe, they do not consistently shift behavioral self-presentation outcomes in online settings.
 keywords: [registered replication, humility, awe, emotion, self-concept, CREP, video manipulation]
 bibliography: references.bib
 format: apaquarto-pdf
+mask: TRUE 
 ---
 
 ```{r, echo=FALSE, include=FALSE}
@@ -46,7 +47,8 @@ Finally, although six exploratory research questions were listed in our preregis
 
 # Method
 
-The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <https://osf.io/537aq>. Open material and data are available at <https://osf.io/cy287>.
+The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <https://osf.io/537aq>. Open material and data are available at <https://osf.io/cy287> and <https://github.com/********/stellarRep01>. 
+<!--- in dieser Version wurde der Github entfernt :) --->
 
 ## Participants
 
@@ -118,6 +120,8 @@ We explored whether the modern awe video leads to higher subjective ratings on t
 As an exploratory robustness check (E4), we evaluated an alternative log-transformation $$\text{Balance Score}_{\text{E4}} = \log_2\left(\frac{\text{number of strengths} + 1}{\text{number of weaknesses} + 1}\right)$$ that retains participants with zero reported weaknesses and includes outliers ($N = `r nrow(dat_H1_alt)`$). Under this operationalization, the  $t$-test comparing the control condition ($M = `r round(mean(dat_H1_alt$balance1_log[dat_H1_alt$condition == "control"], na.rm = TRUE), 2)`$, $SD = `r round(sd(dat_H1_alt$balance1_log[dat_H1_alt$condition == "control"], na.rm = TRUE), 2)`$ ) to the original awe condition ($M = `r round(mean(dat_H1_alt$balance1_log[dat_H1_alt$condition == "exp_old"], na.rm = TRUE), 2)`$, $SD = `r round(sd(dat_H1_alt$balance1_log[dat_H1_alt$condition == "exp_old"], na.rm = TRUE), 2)`$) approached, but did not reach, conventional significance levels,
 $t(`r round(t.test(dat_H1_alt$balance1_log[dat_H1_alt$condition == "control"], dat_H1_alt$balance1_log[dat_H1_alt$condition == "exp_old"], alternative = "two.sided", var.equal = TRUE)$parameter, 2)`) =`r round(t.test(dat_H1_alt$balance1_log[dat_H1_alt$condition == "control"], dat_H1_alt$balance1_log[dat_H1_alt$condition == "exp_old"], alternative = "two.sided", var.equal = TRUE)$statistic, 2)`$, $p = `r papaja::apa_p(t_H1_alt$p.value)`$ (two-sided).
 
+<!-- Das die KI mir da wirklich mehrmals einen t-test berechnen wollte (at max bei 3 mal) fand ich zu lustig um das normal hinzuschreiben :) -->
+
 # Discussion
 
 The primary objective of the present study was to examine whether momentary experiences of awe elicit increased state humility in a behavioral self-disclosure task. To this end, we conducted a preregistered direct replication and extension of Study 3 by @Stellar2018, comparing the original awe-inducing space-zoom video and a newly modernized awe video condition against a neutral control video. State humility was operationalized as the log-transformed ratio of personal strengths to weaknesses listed during a brief writing task.
@@ -148,3 +152,5 @@ While brief space-zoom videos effectively induce subjective awe in German-speaki
 
 ::: {#refs}
 :::
+
+
