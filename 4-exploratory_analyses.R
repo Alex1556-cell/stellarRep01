@@ -24,10 +24,10 @@ ggbetweenstats(
   type = "parametric"
 )
 
-t.test(
+t_H1_alt = t.test(
   dat_H1_alt$balance1_log[dat_H1_alt$condition == "control"],
   dat_H1_alt$balance1_log[dat_H1_alt$condition == "exp_old"],
-  alternative = "greater",
+  alternative = "two.sided",
   var.equal = TRUE
 )
 
