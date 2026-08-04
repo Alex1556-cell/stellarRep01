@@ -19,7 +19,6 @@ abstract: |
 keywords: [registered replication, humility, awe, emotion, self-concept, CREP, video manipulation]
 bibliography: references.bib
 format: apaquarto-pdf
-mask: TRUE 
 ---
 
 ```{r, echo=FALSE, include=FALSE}
@@ -47,8 +46,8 @@ Finally, although six exploratory research questions were listed in our preregis
 
 # Method
 
-The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <https://osf.io/537aq>. Open material and data are available at <https://osf.io/cy287> and <https://github.com/********/stellarRep01>. 
-<!--- in dieser Version wurde der Github entfernt :) --->
+The hypotheses, operationalizations, analysis plan, inference criteria, and sample size justification have been preregistered at <https://osf.io/537aq>. Open material and data are available at <https://osf.io/cy287> and <https://github.com/Alex1556-cell/stellarRep01>. 
+
 
 ## Participants
 
