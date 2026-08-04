@@ -31,3 +31,8 @@ The data dictionary is in `doc/Data_Dictionary.ods`.
 
 This repository was created by [Felix Schönbrodt](https://nicebread.de).
 All code in this repository is under a CC-BY 4.0 license.
+
+## Contact 
+
+This version is by Alex Kinn. Contact via: 
+Email: Alex.Kinn@campus.lmu.de OR kinn.alex.cf@gmail.com
